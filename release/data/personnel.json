@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "张三",
+    "employee_id": "WX0001",
+    "contact": "13800000000",
+    "group": "assign",
+    "create_time": "2025-09-26 00:11:03",
+    "modify_time": "2025-09-26 00:11:03"
+  },
+  {
+    "id": 2,
+    "name": "李四",
+    "employee_id": "WX0002",
+    "contact": "13800000001",
+    "group": "repair",
+    "create_time": "2025-09-26 00:11:03",
+    "modify_time": "2025-09-26 00:11:03"
+  }
+]

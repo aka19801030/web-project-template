@@ -1,0 +1,10 @@
+import pandas as pd
+
+# 创建Excel模板
+df = pd.DataFrame(columns=[
+    '报修日期', '报修地址', '联系电话', '报修事项', '下派人员', '维修人员', 
+    '下派时间', '修复情况', '工作类型'
+])
+
+# 保存为Excel文件
+df.to_excel('d:\\编程实验\\Workload\\templates\\import_template.xlsx', index=False)
